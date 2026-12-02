@@ -110,6 +110,73 @@ a:focus-visible {
   object-position: 50% 52%;
 }
 
+/* Campaign Reader: Story spotlight (style1), screenshot on a paper panel */
+.spotlight.style1.product {
+  border-top: 1px solid #e2e4e7;
+}
+
+.spotlight.style1.product .content {
+  width: 45%;
+  max-width: none;
+  padding: clamp(3rem, 7vw, 7rem) var(--gutter);
+}
+
+.product h2 {
+  margin: 0;
+  color: var(--ink);
+  font: 400 clamp(2rem, 3.4vw, 3rem)/1.1 var(--serif);
+  letter-spacing: -0.02em;
+}
+
+.product .eyebrow {
+  margin: 0 0 1rem;
+  color: var(--ridge);
+  font: 500 0.72rem/1.4 var(--serif);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.product p:not(.eyebrow) {
+  max-width: 30rem;
+  margin: 1.25rem 0 0;
+  font-size: 1.13rem;
+}
+
+.product ul.actions {
+  margin: 2rem 0 0;
+}
+
+.product .button {
+  box-shadow: inset 0 0 0 1px var(--ridge);
+  color: var(--ridge) !important;
+  font-family: var(--serif);
+  font-weight: 500;
+}
+
+.product .button:hover {
+  background-color: var(--ridge);
+  color: #fff !important;
+  text-decoration: none;
+}
+
+.spotlight.style1.product .image.shot-panel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 55%;
+  min-width: 0;
+  padding: clamp(1.5rem, 4vw, 4.5rem);
+  background: #f2f0eb;
+}
+
+.spotlight.style1.product .shot-panel img {
+  position: static;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 18px 26px rgba(32, 42, 52, 0.18)) drop-shadow(0 1px 3px rgba(32, 42, 52, 0.22));
+}
+
 .colophon {
   padding: 1rem var(--gutter);
   border-top: 1px solid #e2e4e7;
@@ -141,5 +208,20 @@ a:focus-visible {
     flex-grow: 1;
     width: 100%;
     aspect-ratio: 994 / 1440;
+  }
+
+  .spotlight.style1.product,
+  .spotlight.style1.product.orient-right {
+    flex-direction: column;
+    text-align: left !important;
+  }
+
+  .spotlight.style1.product .content,
+  .spotlight.style1.product .image.shot-panel {
+    width: 100%;
+  }
+
+  .spotlight.style1.product .content {
+    padding: 3rem var(--gutter);
   }
 }
