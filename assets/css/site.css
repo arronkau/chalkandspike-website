@@ -110,7 +110,7 @@ a:focus-visible {
   object-position: 50% 52%;
 }
 
-/* Campaign Reader: Story spotlight (style1), screenshot on a paper panel */
+/* Products: Story spotlight (style1), image on a paper panel */
 .spotlight.style1.product {
   border-top: 1px solid #e2e4e7;
 }
@@ -142,8 +142,17 @@ a:focus-visible {
   font-size: 1.13rem;
 }
 
+/* Story's reset strips italics from cite. */
+.product cite {
+  font-style: italic;
+}
+
 .product ul.actions {
   margin: 2rem 0 0;
+}
+
+.product ul.actions li {
+  padding-left: 0;
 }
 
 .product .button {
@@ -175,6 +184,11 @@ a:focus-visible {
   height: auto;
   object-fit: contain;
   filter: drop-shadow(0 18px 26px rgba(32, 42, 52, 0.18)) drop-shadow(0 1px 3px rgba(32, 42, 52, 0.22));
+}
+
+/* A portrait cover needs a cap, or it towers over the copy. */
+.spotlight.style1.product .cover-panel img {
+  width: min(100%, 27rem);
 }
 
 .colophon {
